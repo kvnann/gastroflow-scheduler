@@ -9,8 +9,9 @@ from __future__ import annotations
 
 from datetime import date, timedelta
 from typing import Annotated, Literal, Self
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import AfterValidator, BaseModel, ConfigDict, Field, model_validator
 from pydantic.alias_generators import to_camel
 
 QUEUE_GENERATE = "schedule.generate"
@@ -37,7 +38,22 @@ Uuid = Annotated[
 IsoDate = Annotated[str, Field(pattern=r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")]
 IsoMonth = Annotated[str, Field(pattern=r"^[0-9]{4}-(0[1-9]|1[0-2])$")]
 ClockTime = Annotated[str, Field(pattern=r"^([01][0-9]|2[0-3]):[0-5][0-9]$")]
-Timezone = Annotated[str, Field(pattern=r"^(UTC|[A-Za-z][A-Za-z0-9_+-]*(/[A-Za-z0-9_+-]+){1,2})$")]
+
+
+def _known_zone(name: str) -> str:
+    try:
+        ZoneInfo(name)
+    except (ZoneInfoNotFoundError, ValueError) as error:
+        msg = f"unknown time zone {name}"
+        raise ValueError(msg) from error
+    return name
+
+
+Timezone = Annotated[
+    str,
+    Field(pattern=r"^(UTC|[A-Za-z][A-Za-z0-9_+-]*(/[A-Za-z0-9_+-]+){1,2})$"),
+    AfterValidator(_known_zone),
+]
 Minutes = Annotated[int, Field(strict=True, ge=0, le=_MAX_SAFE_INTEGER)]
 Count = Annotated[int, Field(strict=True, ge=0, le=_MAX_SAFE_INTEGER)]
 

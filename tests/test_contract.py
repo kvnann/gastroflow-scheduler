@@ -315,3 +315,11 @@ def test_property_names_and_required_sets_match_published_schema(
 ) -> None:
     generated = model.model_json_schema(by_alias=True)
     compare(schemas[schema_name], generated, generated.get("$defs", {}), schema_name)
+
+
+def test_unknown_time_zone_is_refused(small_cafe: dict) -> None:
+    from gastroflow_scheduler.contract import ScheduleRequest  # noqa: PLC0415
+
+    small_cafe["timezone"] = "Europe/Gastroflow"
+    with pytest.raises(ValidationError, match="unknown time zone"):
+        ScheduleRequest.model_validate(small_cafe)

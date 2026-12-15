@@ -9,6 +9,7 @@ dependencies = [
     "bullmq==3.7.0",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.4",
+    "tzdata==2026.6",
 ]
 
 [dependency-groups]
@@ -45,4 +46,4 @@ select = ["E", "W", "F", "I", "UP", "B", "ANN", "D", "S", "SIM", "RUF", "PT", "N
 convention = "google"
 
 [tool.ruff.lint.per-file-ignores]
-"tests/**" = ["S101", "S108", "D", "PLR2004"]
+"tests/**" = ["S101", "S108", "D", "PLR2004", "PLR0913", "PLR0917"]
