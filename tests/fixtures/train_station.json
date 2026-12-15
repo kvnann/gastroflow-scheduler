@@ -1,0 +1,7350 @@
+{
+ "schemaVersion": 1,
+ "runId": "00000000-0000-7000-8000-000000000001",
+ "businessId": "00000000-0000-7000-8000-000000000002",
+ "storeId": "00000000-0000-7000-8000-000000000003",
+ "timezone": "Europe/Berlin",
+ "period": {
+  "from": "2027-02-01",
+  "to": "2027-02-28"
+ },
+ "slotMinutes": 15,
+ "rules": {
+  "id": "DE-2026-01",
+  "country": "DE",
+  "validFrom": "2026-01-01",
+  "adultFromAge": 18,
+  "adult": {
+   "maxDailyMinutes": 600,
+   "breaks": [
+    {
+     "afterMinutes": 360,
+     "minBreak": 30
+    },
+    {
+     "afterMinutes": 540,
+     "minBreak": 45
+    }
+   ],
+   "restMinutes": {
+    "min": 600,
+    "max": 660,
+    "default": 660
+   },
+   "softWeeklyMinutes": 2880,
+   "freeSundaysPerYear": 15
+  },
+  "minor": {
+   "maxDailyMinutes": 480,
+   "maxWeeklyMinutes": 2400,
+   "maxDaysPerWeek": 5,
+   "restMinutes": 720,
+   "breaks": [
+    {
+     "afterMinutes": 270,
+     "minBreak": 30
+    },
+    {
+     "afterMinutes": 360,
+     "minBreak": 60
+    }
+   ],
+   "window": {
+    "startMinutes": 360,
+    "endMinutes": 1200,
+    "relaxedFromAge": 16,
+    "relaxedEndMinutes": 1320
+   }
+  }
+ },
+ "store": {
+  "minShiftMinutes": 240,
+  "maxShiftMinutes": 600,
+  "restMinutes": 660
+ },
+ "demand": [
+  {
+   "date": "2027-02-01",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-11",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-12",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-15",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-16",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-17",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-18",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-19",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-21",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-22",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-24",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-25",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  },
+  {
+   "date": "2027-02-28",
+   "windows": [
+    {
+     "startTime": "05:00",
+     "endTime": "09:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "09:00",
+     "endTime": "11:00",
+     "headcount": 3
+    },
+    {
+     "startTime": "11:00",
+     "endTime": "15:00",
+     "headcount": 6
+    },
+    {
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "headcount": 4
+    },
+    {
+     "startTime": "18:00",
+     "endTime": "22:00",
+     "headcount": 5
+    },
+    {
+     "startTime": "22:00",
+     "endTime": "00:00",
+     "headcount": 2
+    }
+   ]
+  }
+ ],
+ "existingOpenShifts": [],
+ "workers": [
+  {
+   "memberId": "00000000-0000-7000-8000-000100000010",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "full_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "16:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "19:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000011",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "full_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "11:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "15:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "11:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [
+    {
+     "id": "00000000-0000-7000-8000-000200000101",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-06",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000102",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-07",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000103",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-11",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000104",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-12",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000105",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-15",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000106",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-17",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000107",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-22",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000108",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-27",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    }
+   ],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000012",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "full_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "22:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000013",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "full_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [
+    {
+     "id": "00000000-0000-7000-8000-000200000301",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-03",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000302",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-05",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000303",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-12",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000304",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-13",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000305",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-15",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000306",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-16",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000307",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-24",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200000308",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-28",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    }
+   ],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000014",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "full_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "16:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000015",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "full_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "16:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "15:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "16:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "18:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000016",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "full_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "11:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000017",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "full_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 2400,
+     "maxMinutes": 2400
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "16:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "11:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "19:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000018",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "part_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "16:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "16:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "18:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000019",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "part_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "11:00",
+       "endTime": "18:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000020",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "part_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "16:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "17:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000021",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "part_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "11:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "15:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000022",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "part_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "16:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "16:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000023",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "part_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "16:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "18:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000024",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "part_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [
+    {
+     "id": "00000000-0000-7000-8000-000200001401",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-01",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200001402",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-02",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200001403",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-09",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200001404",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-12",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200001405",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-20",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200001406",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-21",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200001407",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-25",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    },
+    {
+     "id": "00000000-0000-7000-8000-000200001408",
+     "storeId": "00000000-0000-7000-8000-000000000099",
+     "date": "2027-02-28",
+     "startTime": "10:00",
+     "endTime": "16:00",
+     "plannedBreakMinutes": 30,
+     "timeZone": "Europe/Berlin",
+     "restMinutes": 660
+    }
+   ],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000025",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "part_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 1200,
+     "maxMinutes": 1320
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "16:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000026",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "minijob",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": 2601
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000027",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "minijob",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": 2601
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "21:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000028",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "minijob",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": 2601
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "11:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "11:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-25",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000029",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "minijob",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": 2601
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "11:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "16:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000030",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "minijob",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": 2601
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "15:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "19:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000031",
+   "adultFrom": null,
+   "relaxedFrom": null,
+   "employmentType": "minijob",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 0,
+     "maxMinutes": null
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": 2601
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "23:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "10:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "00:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "05:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000032",
+   "adultFrom": "2030-03-01",
+   "relaxedFrom": "2028-01-01",
+   "employmentType": "part_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 900,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 900,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 900,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 900,
+     "maxMinutes": null
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "11:00"
+      },
+      {
+       "startTime": "12:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      },
+      {
+       "startTime": "17:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000033",
+   "adultFrom": "2027-09-01",
+   "relaxedFrom": "2026-01-01",
+   "employmentType": "part_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 900,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 900,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 900,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 900,
+     "maxMinutes": null
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "13:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "13:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-21",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "12:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-28",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "20:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  },
+  {
+   "memberId": "00000000-0000-7000-8000-000100000034",
+   "adultFrom": "2027-09-01",
+   "relaxedFrom": "2026-01-01",
+   "employmentType": "part_time",
+   "weeks": [
+    {
+     "weekStart": "2027-02-01",
+     "targetMinutes": 900,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-08",
+     "targetMinutes": 900,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-15",
+     "targetMinutes": 900,
+     "maxMinutes": null
+    },
+    {
+     "weekStart": "2027-02-22",
+     "targetMinutes": 900,
+     "maxMinutes": null
+    }
+   ],
+   "months": [
+    {
+     "month": "2027-02",
+     "maxMinutes": null
+    }
+   ],
+   "availability": [
+    {
+     "date": "2027-02-01",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      },
+      {
+       "startTime": "16:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "12:00"
+      },
+      {
+       "startTime": "14:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "17:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-14",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "16:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "20:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "ranges": [
+      {
+       "startTime": "09:00",
+       "endTime": "18:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "13:00"
+      },
+      {
+       "startTime": "15:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "ranges": [
+      {
+       "startTime": "11:00",
+       "endTime": "19:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "ranges": [
+      {
+       "startTime": "07:00",
+       "endTime": "15:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "ranges": [
+      {
+       "startTime": "10:00",
+       "endTime": "21:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "ranges": [
+      {
+       "startTime": "08:00",
+       "endTime": "16:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-26",
+     "ranges": [
+      {
+       "startTime": "06:00",
+       "endTime": "14:00"
+      },
+      {
+       "startTime": "17:00",
+       "endTime": "22:00"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "ranges": [
+      {
+       "startTime": "14:00",
+       "endTime": "22:00"
+      }
+     ]
+    }
+   ],
+   "fixedShifts": [],
+   "previousShifts": []
+  }
+ ],
+ "options": {
+  "timeLimitSeconds": 60,
+  "randomSeed": 42
+ }
+}

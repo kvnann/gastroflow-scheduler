@@ -15,7 +15,8 @@ Requires [uv](https://docs.astral.sh/uv/) and Python 3.13 (installed by uv).
 uv sync --locked                 # install dependencies
 uv run ruff check                # lint
 uv run ruff format --check       # formatting
-uv run pytest                    # tests
+uv run pytest                    # tests, including the 60 s performance test
+uv run pytest -m 'not slow'      # tests without the performance test
 ```
 
 Run `lefthook install` once to enable the pre-commit hook (gitleaks, ruff).
