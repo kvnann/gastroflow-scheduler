@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "runId": "00000000-0000-7000-8000-000000000001",
+  "businessId": "00000000-0000-7000-8000-000000000002",
+  "storeId": "00000000-0000-7000-8000-000000000003",
+  "timezone": "Europe/Berlin",
+  "period": {
+    "from": "2027-01-04",
+    "to": "2027-01-10"
+  },
+  "slotMinutes": 15,
+  "rules": {
+    "id": "DE-2026-01",
+    "country": "DE",
+    "validFrom": "2026-01-01",
+    "adultFromAge": 18,
+    "adult": {
+      "maxDailyMinutes": 600,
+      "breaks": [
+        {
+          "afterMinutes": 360,
+          "minBreak": 30
+        },
+        {
+          "afterMinutes": 540,
+          "minBreak": 45
+        }
+      ],
+      "restMinutes": {
+        "min": 600,
+        "max": 660,
+        "default": 660
+      },
+      "softWeeklyMinutes": 2880,
+      "freeSundaysPerYear": 15
+    },
+    "minor": {
+      "maxDailyMinutes": 480,
+      "maxWeeklyMinutes": 2400,
+      "maxDaysPerWeek": 5,
+      "restMinutes": 720,
+      "breaks": [
+        {
+          "afterMinutes": 270,
+          "minBreak": 30
+        },
+        {
+          "afterMinutes": 360,
+          "minBreak": 60
+        }
+      ],
+      "window": {
+        "startMinutes": 360,
+        "endMinutes": 1200,
+        "relaxedFromAge": 16,
+        "relaxedEndMinutes": 1320
+      }
+    }
+  },
+  "store": {
+    "minShiftMinutes": 240,
+    "maxShiftMinutes": 480,
+    "restMinutes": 660
+  },
+  "demand": [
+    {
+      "date": "2027-01-04",
+      "windows": [
+        {
+          "startTime": "08:00",
+          "endTime": "14:00",
+          "headcount": 1
+        },
+        {
+          "startTime": "11:00",
+          "endTime": "13:00",
+          "headcount": 2
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "windows": [
+        {
+          "startTime": "08:00",
+          "endTime": "14:00",
+          "headcount": 1
+        },
+        {
+          "startTime": "11:00",
+          "endTime": "13:00",
+          "headcount": 2
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "windows": [
+        {
+          "startTime": "08:00",
+          "endTime": "14:00",
+          "headcount": 1
+        },
+        {
+          "startTime": "11:00",
+          "endTime": "13:00",
+          "headcount": 2
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "windows": [
+        {
+          "startTime": "08:00",
+          "endTime": "14:00",
+          "headcount": 1
+        },
+        {
+          "startTime": "11:00",
+          "endTime": "13:00",
+          "headcount": 2
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "windows": [
+        {
+          "startTime": "08:00",
+          "endTime": "14:00",
+          "headcount": 1
+        },
+        {
+          "startTime": "11:00",
+          "endTime": "13:00",
+          "headcount": 2
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "windows": [
+        {
+          "startTime": "08:00",
+          "endTime": "14:00",
+          "headcount": 1
+        },
+        {
+          "startTime": "11:00",
+          "endTime": "13:00",
+          "headcount": 2
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "windows": []
+    }
+  ],
+  "existingOpenShifts": [],
+  "workers": [
+    {
+      "memberId": "00000000-0000-7000-8000-000000000010",
+      "adultFrom": null,
+      "relaxedFrom": null,
+      "employmentType": "full_time",
+      "weeks": [
+        {
+          "weekStart": "2027-01-04",
+          "targetMinutes": 2400,
+          "maxMinutes": null
+        }
+      ],
+      "months": [
+        {
+          "month": "2027-01",
+          "maxMinutes": null
+        }
+      ],
+      "availability": [
+        {
+          "date": "2027-01-04",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-05",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-07",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-08",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        }
+      ],
+      "fixedShifts": [],
+      "previousShifts": []
+    },
+    {
+      "memberId": "00000000-0000-7000-8000-000000000011",
+      "adultFrom": null,
+      "relaxedFrom": null,
+      "employmentType": "part_time",
+      "weeks": [
+        {
+          "weekStart": "2027-01-04",
+          "targetMinutes": 1200,
+          "maxMinutes": 1500
+        }
+      ],
+      "months": [
+        {
+          "month": "2027-01",
+          "maxMinutes": null
+        }
+      ],
+      "availability": [
+        {
+          "date": "2027-01-04",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-05",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-07",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-08",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        }
+      ],
+      "fixedShifts": [],
+      "previousShifts": []
+    },
+    {
+      "memberId": "00000000-0000-7000-8000-000000000012",
+      "adultFrom": null,
+      "relaxedFrom": null,
+      "employmentType": "minijob",
+      "weeks": [
+        {
+          "weekStart": "2027-01-04",
+          "targetMinutes": 600,
+          "maxMinutes": 900
+        }
+      ],
+      "months": [
+        {
+          "month": "2027-01",
+          "maxMinutes": 31200
+        }
+      ],
+      "availability": [
+        {
+          "date": "2027-01-04",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-05",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-07",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-08",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "ranges": [
+            {
+              "startTime": "07:00",
+              "endTime": "15:00"
+            }
+          ]
+        }
+      ],
+      "fixedShifts": [],
+      "previousShifts": []
+    }
+  ],
+  "options": {
+    "timeLimitSeconds": 10,
+    "randomSeed": 42
+  }
+}
