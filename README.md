@@ -4,8 +4,17 @@ Python service of Gastroflow that builds shift plans. It consumes `schedule.gene
 BullMQ (queued by the NestJS backend), solves them with OR-Tools CP-SAT under the German labor
 rules, and answers on `schedule.result`.
 
-This repository currently contains the project tooling and the Pydantic models of the job
-contract (`src/gastroflow_scheduler/contract.py`).
+The worker (`python -m gastroflow_scheduler`) takes one job at a time, reports progress on the
+generate job, adds the result to `schedule.result` and writes a heartbeat file that the container
+health check reads (`python -m gastroflow_scheduler.healthcheck`, no Redis call). SIGTERM finishes
+the current job before the process exits.
+
+```sh
+docker build -t gastroflow-scheduler:local .
+```
+
+Tests marked `redis` need a server: set `REDIS_URL` (they fail in CI when it is missing and skip
+elsewhere).
 
 ## Commands
 

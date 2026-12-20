@@ -58,4 +58,29 @@ jobs:
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-  # The image job is added together with the Dockerfile.
+  image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Build
+        run: docker build -t gastroflow-scheduler:ci .
+      - name: Check user and health check
+        run: |
+          test "$(docker inspect -f '{{.Config.User}}' gastroflow-scheduler:ci)" = "scheduler"
+          test -n "$(docker inspect -f '{{if .Config.Healthcheck}}yes{{end}}' gastroflow-scheduler:ci)"
+      - name: Run against Redis until healthy
+        run: |
+          docker network create ci
+          docker run -d --name redis --network ci redis:7
+          docker run -d --name scheduler --network ci -e REDIS_URL=redis://redis:6379/0 \
+            gastroflow-scheduler:ci
+          for _ in $(seq 1 30); do
+            status="$(docker inspect -f '{{.State.Health.Status}}' scheduler)"
+            [ "$status" = "healthy" ] && exit 0
+            sleep 2
+          done
+          docker logs scheduler
+          echo "scheduler did not become healthy"; exit 1
