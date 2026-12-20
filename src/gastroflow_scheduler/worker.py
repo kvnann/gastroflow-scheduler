@@ -6,6 +6,7 @@ import asyncio
 import contextlib
 import logging
 import signal
+import threading
 import time
 from collections.abc import Awaitable, Callable
 from pathlib import Path
@@ -78,7 +79,13 @@ def _parse(data: object) -> ScheduleRequest | ScheduleResult:
     Raises:
         ValidationError: The payload has no readable run, business and store id.
     """
-    ids = _Ids.model_validate(data)
+    try:
+        ids = _Ids.model_validate(data)
+    except ValidationError as error:
+        # Field names only: pydantic's own text repeats the start of the payload.
+        fields = ", ".join(str(e["loc"][0]) if e["loc"] else "payload" for e in error.errors())
+        msg = f"unreadable ids: {fields}"
+        raise ValueError(msg) from None
     if isinstance(data, dict) and data.get("schemaVersion") != SCHEMA_VERSION:
         return _failure(ids, "UNSUPPORTED_VERSION", f"schemaVersion {data.get('schemaVersion')!r}")
     try:
@@ -108,12 +115,14 @@ def build_processor(result_queue: Queue, threads: int) -> Processor:
         else:
             request = parsed
             last: list[Any] = [0.0, ""]
+            guard = threading.Lock()  # the solver callback and its timer both report
 
             def report(phase: str, percent: int) -> None:
                 now = time.monotonic()
-                if phase == last[1] and now - last[0] < PROGRESS_INTERVAL_SECONDS:
-                    return
-                last[:] = [now, phase]
+                with guard:
+                    if phase == last[1] and now - last[0] < PROGRESS_INTERVAL_SECONDS:
+                        return
+                    last[:] = [now, phase]
                 progress = ScheduleProgress(
                     run_id=request.run_id,
                     business_id=request.business_id,
@@ -174,6 +183,7 @@ async def run(settings: Settings, stop: asyncio.Event) -> None:
             "maxStalledCount": 1,
         },
     )
+    worker.on("error", lambda e: logger.error("worker error: %s", type(e).__name__))
     beat = asyncio.create_task(
         heartbeat.run(url, Path(settings.heartbeat_file), settings.heartbeat_interval_seconds, stop)
     )

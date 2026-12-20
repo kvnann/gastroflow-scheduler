@@ -19,6 +19,9 @@ def _mtimes(path: Path, seen: set[int]) -> None:
 @pytest.mark.redis
 async def test_heartbeat_advances_while_solving(tmp_path: Path) -> None:
     request = ScheduleRequest.model_validate_json((FIXTURES / "train_station.json").read_text())
+    request = request.model_copy(
+        update={"options": request.options.model_copy(update={"time_limit_seconds": 6})}
+    )
     path = tmp_path / "hb" / "heartbeat"
     stop = asyncio.Event()
     beat = asyncio.create_task(heartbeat.run(redis_url(), path, 0.5, stop))

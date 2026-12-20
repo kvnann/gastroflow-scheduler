@@ -217,5 +217,6 @@ def solve(
     try:
         return _solve(request, started, threads, deterministic, on_progress)
     except Exception as error:
-        logger.exception("solver failed", extra={"run_id": request.run_id})
-        return _error(request, started, f"{type(error).__name__}: {error}")
+        # Type only: exception text can repeat request values (dates, budgets).
+        logger.error("solver failed: %s", type(error).__name__, extra={"run_id": request.run_id})
+        return _error(request, started, type(error).__name__)
