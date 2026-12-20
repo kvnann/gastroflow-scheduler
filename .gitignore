@@ -1,0 +1,64 @@
+# dependencies
+node_modules/
+.pnpm-store/
+.venv/
+__pycache__/
+*.py[cod]
+
+# builds and caches
+dist/
+build/
+out/
+coverage/
+.turbo/
+.cache/
+.eslintcache
+*.tsbuildinfo
+.expo/
+web-build/
+ios/
+android/
+.ruff_cache/
+.pytest_cache/
+
+# environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+*.cer
+google-services.json
+GoogleService-Info.plist
+credentials*.json
+service-account*.json
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!*.tfvars.example
+
+# logs
+*.log
+logs/
+
+# os and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# local tooling
+CLAUDE.md
+AGENTS.md
+.claude/
+.cursor/
+.superpowers/
